@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "app.grow8/grow8",
+  "title": "grow8",
+  "description": "Marketing map for your product, built from 228 real cases of how startups got first customers",
+  "version": "1.0.0",
+  "websiteUrl": "https://grow8.app",
+  "repository": {
+    "url": "https://github.com/grow8-app/skills",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://grow8.app/favicon.svg",
+      "mimeType": "image/svg+xml",
+      "sizes": [
+        "any"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://grow8.app/api/mcp"
+    }
+  ]
+}
